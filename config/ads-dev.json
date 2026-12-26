@@ -14,5 +14,7 @@
   "rv_continue_enabled": true,
   "rv_continue_moves": 5,
   "rv_double_enabled": true,
-  "rv_boost_enabled": true
+  "rv_boost_enabled": true,
+  "retry_help": true,
+  "retry_help_from": 2
 }
