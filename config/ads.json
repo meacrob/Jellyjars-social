@@ -1,0 +1,18 @@
+{
+  "_note": "Jelly Jars 2.7.2+ ad rules. The game reads this file about every 10 minutes and it wins over the older ads2.json. Edit a number, commit, and live players pick it up without an app update. Times are seconds of active play or wall-clock where noted.",
+  "ads_enabled": true,
+  "int_enabled": true,
+  "int_rules_272": true,
+  "int_first_active_sec": 180,
+  "int_games_between": 2,
+  "int_active_between_sec": 150,
+  "int_gap_sec": 120,
+  "int_cap": 8,
+  "int_cap_window_sec": 1800,
+  "rv_protect_sec": 90,
+  "int_place_off": "",
+  "rv_continue_enabled": true,
+  "rv_continue_moves": 5,
+  "rv_double_enabled": true,
+  "rv_boost_enabled": true
+}
